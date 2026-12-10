@@ -5,15 +5,25 @@
     <td colspan="2" align="center"><img src="https://gl.chiikawa-pocket.com/en/_astro/Hachiware.OfZO944x.png" alt="Hachiware" width="200"/></td>
   </tr>
   <tr>
-  <td colspan="3" valign="top">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=nyaughh&theme=omni&show_icons=true&hide_border=true&count_private=true&bg_color=00000000" alt="Top Languages"/>
-  </td>
-  <td colspan="3" valign="top">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nyaughh&theme=omni&show_icons=true&hide_border=true&layout=compact&bg_color=00000000" alt="GitHub Stats"/>
-  </td>
-</tr>
+    <td colspan="3" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://kofuda.lh3k.dev/api/stats?user=Nyaughh&theme=cute-dark&bg=transparent&hide_border=1"/>
+        <img height="180" src="https://kofuda.lh3k.dev/api/stats?user=Nyaughh&theme=cute&bg=transparent&hide_border=1" alt="GitHub Stats"/>
+      </picture>
+    </td>
+    <td colspan="3" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://kofuda.lh3k.dev/api/languages?user=Nyaughh&theme=cute-dark&bg=transparent&hide_border=1"/>
+        <img height="180" src="https://kofuda.lh3k.dev/api/languages?user=Nyaughh&theme=cute&bg=transparent&hide_border=1" alt="Most Used Languages"/>
+      </picture>
+    </td>
+  </tr>
+  <tr>
     <td colspan="6">
-      <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nyaughh&theme=minimal&hide_border=true&color=ff69b4&line=ff69b4&point=ff69b4&bg_color=ffffff00" alt="GitHub Activity Graph" style="border-radius: 2px;" />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://kofuda.lh3k.dev/api/activity?user=Nyaughh&theme=cute-dark&bg=transparent&hide_border=1"/>
+        <img width="100%" src="https://kofuda.lh3k.dev/api/activity?user=Nyaughh&theme=cute&bg=transparent&hide_border=1" alt="GitHub Activity Graph"/>
+      </picture>
     </td>
   </tr>
 </table>
